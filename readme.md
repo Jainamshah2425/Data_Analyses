@@ -8,10 +8,8 @@ Analyze marketing and product performance data to identify:
 - Actionable insights for executives
 
 ## Tools Used
-- Python (Pandas, Matplotlib, Seaborn)
-- Power BI
-- DAX
-- Excel
+- Python (Pandas, Matplotlib, Seaborn) for ETL and deriving useful insights
+- Power BI used for data modeling and creating the dashboard.
 
 ## Key Insights
 - 74.9% of campaigns are profitable, but efficiency varies widely
@@ -26,3 +24,4 @@ The Power BI dashboard provides a one-page executive view covering:
 - Risk segmentation of campaigns
 
 
+<img width="1027" height="567" alt="image" src="https://github.com/user-attachments/assets/b63ca860-0803-476d-9dc7-ca3fa144bf82" />
